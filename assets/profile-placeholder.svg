@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" role="img" aria-labelledby="title desc">
+<title id="title">Portrait placeholder</title><desc id="desc">Replace this illustration with Yeasin Arafath's portrait photograph.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e7d8c8"/><stop offset="1" stop-color="#c9b4a1"/></linearGradient></defs>
+<rect width="700" height="900" fill="url(#bg)"/><circle cx="350" cy="300" r="130" fill="#9b7c6a"/><path d="M110 900c15-235 102-360 240-360s225 125 240 360" fill="#765363"/><text x="350" y="790" font-family="Arial,sans-serif" font-size="24" text-anchor="middle" fill="#fff">ADD PROFILE PHOTO</text></svg>

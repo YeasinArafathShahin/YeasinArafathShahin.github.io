@@ -29,3 +29,40 @@ document.addEventListener("DOMContentLoaded", () => {
   const year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const elements = document.querySelectorAll(
+    ".section-heading, .about-grid, .research-grid, " +
+    ".education-grid, .skills-grid, .project-card, " +
+    ".education-item, .interest-list > div, .contact-inner"
+  );
+
+  elements.forEach((element, index) => {
+    element.classList.add("reveal");
+
+    // Slight stagger for project cards
+    if (element.classList.contains("project-card")) {
+      element.style.transitionDelay =
+        `${(index % 2) * 120}ms`;
+    }
+  });
+
+  const observer = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    {
+      threshold: 0.12,
+      rootMargin: "0px 0px -40px 0px"
+    }
+  );
+
+  document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+  });
+});

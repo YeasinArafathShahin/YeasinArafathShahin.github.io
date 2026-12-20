@@ -66,3 +66,30 @@ document.addEventListener("DOMContentLoaded", () => {
     observer.observe(element);
   });
 });
+
+
+const heroArt = document.querySelector(".hero-art");
+
+if (heroArt && !window.matchMedia(
+  "(prefers-reduced-motion: reduce)"
+).matches) {
+  let ticking = false;
+
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      window.requestAnimationFrame(() => {
+        const scrollY = window.scrollY;
+
+        if (scrollY < 700) {
+          heroArt.style.transform =
+            `translateY(${scrollY * 0.12}px)`;
+        }
+
+        ticking = false;
+      });
+
+      ticking = true;
+    }
+  }, { passive: true });
+}
+

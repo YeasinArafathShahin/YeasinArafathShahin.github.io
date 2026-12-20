@@ -476,3 +476,16 @@ body {
     transition: none;
   }
 }
+
+
+.hero-art {
+  will-change: transform;
+}
+
+.hero-art .floating-tag {
+  will-change: transform;
+}
+
+html {
+  scroll-behavior: smooth;
+}

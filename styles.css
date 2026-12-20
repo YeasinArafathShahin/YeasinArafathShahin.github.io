@@ -24,3 +24,390 @@
   color: #95616c;
   padding: 0 9px;
 }
+
+
+/* ==========================================
+   FULL PORTFOLIO VISUAL REFRESH
+   ========================================== */
+
+:root {
+  --paper: #f7f3ec;
+  --paper-dark: #eee8df;
+  --ink: #252a35;
+  --rose: #b66a70;
+  --rose-dark: #87434e;
+  --amber: #d8a66a;
+  --sage: #dce5df;
+  --lavender: #ded8e8;
+  --line: #ded7ce;
+}
+
+/* Main page */
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+::selection {
+  background: var(--rose);
+  color: white;
+}
+
+.topline {
+  background: linear-gradient(
+    90deg,
+    #87434e,
+    #b66a70,
+    #d8a66a,
+    #536b60
+  );
+}
+
+/* Navigation */
+.site-header {
+  background: rgba(247,243,236,.93);
+  backdrop-filter: blur(15px);
+  border-bottom-color: rgba(37,42,53,.1);
+}
+
+.brand span {
+  color: var(--rose);
+}
+
+.nav-contact {
+  border-radius: 4px;
+  transition: .3s ease;
+}
+
+.nav-contact:hover {
+  background: var(--ink);
+  color: white;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+}
+
+.hero h1 em,
+.section-heading h2 em,
+.about h2 em,
+.research h2 em,
+.education-grid h2 em,
+.skills-grid h2 em {
+  color: var(--rose);
+}
+
+.hero-art {
+  animation: fadeIn .9s ease both;
+}
+
+.portrait-frame {
+  background: linear-gradient(145deg, #e9dfd3, #ded8e8);
+  box-shadow: 16px 20px 0 rgba(182,106,112,.15);
+  transition: .4s ease;
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.05);
+}
+
+.orbit-two {
+  animation: orbitRotate 55s linear infinite;
+}
+
+.floating-tag {
+  border: 1px solid rgba(37,42,53,.07);
+  box-shadow: 0 8px 25px rgba(37,42,53,.1);
+}
+
+.tag-top {
+  animation: floatTag 5s ease-in-out infinite;
+}
+
+.tag-bottom {
+  animation: floatTag 5s 1s ease-in-out infinite;
+}
+
+.hero-spark {
+  color: var(--rose);
+  animation: sparkle 4s ease-in-out infinite;
+}
+
+/* Buttons */
+.button {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(37,42,53,.18);
+}
+
+.button-dark {
+  background: var(--ink);
+}
+
+.button-dark:hover {
+  background: var(--rose-dark);
+}
+
+/* Interest strip */
+.ticker {
+  background: var(--ink);
+  color: #f7f3ec;
+  padding: 0;
+}
+
+.ticker .skills-strip {
+  background: transparent;
+  border: 0;
+  padding: 19px 15px;
+}
+
+.ticker .skills-strip p {
+  color: #f7f3ec;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+}
+
+.ticker .skills-strip span {
+  color: var(--amber);
+}
+
+/* About */
+.about {
+  border-color: var(--line);
+}
+
+.about-copy {
+  color: #686a70;
+}
+
+/* Project section */
+.work-section {
+  background: linear-gradient(
+    135deg,
+    #eee8df 0%,
+    #f2ede6 55%,
+    #e8e4eb 100%
+  );
+}
+
+.project-card {
+  background: #fffdf9;
+  border: 1px solid rgba(37,42,53,.08);
+  border-radius: 5px;
+  overflow: hidden;
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    border-color .35s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(37,42,53,.12);
+  border-color: rgba(182,106,112,.4);
+}
+
+/* More colourful project panels */
+.visual-burgundy {
+  background: linear-gradient(145deg,#8b4655,#512b43);
+}
+
+.visual-olive {
+  background: linear-gradient(145deg,#839077,#485d52);
+}
+
+.visual-blue {
+  background: linear-gradient(145deg,#66899a,#354d68);
+}
+
+.visual-sand {
+  background: linear-gradient(145deg,#d2a66e,#986b4f);
+}
+
+.visual-plum {
+  background: linear-gradient(145deg,#93809e,#554b6d);
+}
+
+.visual-charcoal {
+  background: linear-gradient(145deg,#59636b,#252a35);
+}
+
+.project-visual {
+  position: relative;
+}
+
+.project-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,.16),
+    transparent 50%,
+    rgba(0,0,0,.15)
+  );
+  pointer-events: none;
+}
+
+.visual-letters {
+  transition: transform .4s ease;
+}
+
+.project-card:hover .visual-letters {
+  transform: scale(1.12) rotate(-3deg);
+}
+
+.project-info h3 {
+  color: var(--ink);
+}
+
+.project-type {
+  color: var(--rose-dark);
+}
+
+.tag-list span {
+  background: #eee9e2;
+  border-radius: 3px;
+}
+
+/* Filters */
+.filter {
+  border-radius: 3px;
+  transition: all .25s ease;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Research */
+.interest-list > div {
+  transition: padding .25s ease, background .25s ease;
+}
+
+.interest-list > div:hover {
+  padding-left: 10px;
+  background: rgba(222,216,232,.28);
+}
+
+.interest-list > div > span {
+  color: var(--rose);
+}
+
+/* Education */
+.education-section {
+  background: linear-gradient(
+    125deg,
+    #e5ebe5,
+    #e8e6e9 55%,
+    #eee4df
+  );
+}
+
+.education-item {
+  border-left: 2px solid rgba(182,106,112,.6);
+}
+
+/* Skills */
+.skills-section {
+  background: var(--paper);
+}
+
+.skills-content > div {
+  border-top: 2px solid #d9c7c1;
+  transition: .3s ease;
+}
+
+.skills-content > div:hover {
+  border-color: var(--rose);
+  transform: translateY(-3px);
+}
+
+/* Contact */
+.contact-section {
+  background:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(182,106,112,.24),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 85% 85%,
+      rgba(216,166,106,.2),
+      transparent 28%
+    ),
+    var(--ink);
+}
+
+.contact-inner .section-kicker {
+  color: #e0a3aa;
+}
+
+.contact-inner h2 em {
+  color: #e2a2a8;
+}
+
+.button-light:hover {
+  background: var(--amber);
+}
+
+/* Footer */
+.footer {
+  background: #1d222b;
+}
+
+.footer a {
+  color: #f0d2c8;
+}
+
+/* Motion */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatTag {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes orbitRotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    transform: rotate(0) scale(1);
+    opacity: .8;
+  }
+  50% {
+    transform: rotate(18deg) scale(1.18);
+    opacity: 1;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -489,3 +489,27 @@ body {
 html {
   scroll-behavior: smooth;
 }
+
+/* Improve scroll animation performance */
+.reveal {
+  will-change: opacity, transform;
+  backface-visibility: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Prevent animations from affecting hidden filtered cards */
+.project-card.hidden {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.visible {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

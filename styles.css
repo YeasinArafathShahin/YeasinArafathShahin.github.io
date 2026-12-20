@@ -411,3 +411,68 @@ body {
     scroll-behavior: auto !important;
   }
 }
+
+
+/* Scroll reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(45px);
+  transition:
+    opacity .8s ease,
+    transform .8s cubic-bezier(.2,.7,.2,1);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-45px);
+  transition: all .8s ease;
+}
+
+.reveal-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(45px);
+  transition: all .8s ease;
+}
+
+.reveal-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Stagger project cards */
+.project-card {
+  transition:
+    opacity .7s ease,
+    transform .7s ease,
+    box-shadow .35s ease;
+}
+
+/* Subtle image zoom */
+.portrait-frame img {
+  transition: transform 1s ease;
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.06);
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal-left,
+  .reveal-right {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
